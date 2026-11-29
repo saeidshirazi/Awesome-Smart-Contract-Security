@@ -143,6 +143,7 @@
 * [Pashov Audit Group Skills](https://github.com/pashov/skills) - Open-source agent skills for Solidity security: AI audit, pre-audit x-ray threat model, and Echidna/Medusa fuzz suite generation. MIT.
 * [drain-scan](https://github.com/secrypta/drain-scan) - Static linter for drain surfaces in smart wallets, ERC-4337 accounts and EIP-7702 delegates; precision-first, public benchmark. MIT.
 * [wallet-harness](https://github.com/secrypta/wallet-harness) - Corpus of wallet-drain attack vectors as executable Foundry reproductions, for scoring detectors and wallets against labeled cases. MIT.
+* [probix-7702](https://github.com/secrypta/probix-7702) - Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.
 ### Runtime Monitoring & Scam Detection
 
 These tools complement static analysis by watching contracts post-deployment for honeypots, rug pulls, and adversarial deployer patterns. Most are free to use.
