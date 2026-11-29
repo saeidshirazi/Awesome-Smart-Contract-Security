@@ -144,6 +144,7 @@
 * [drain-scan](https://github.com/secrypta/drain-scan) - Static linter for drain surfaces in smart wallets, ERC-4337 accounts and EIP-7702 delegates; precision-first, public benchmark. MIT.
 * [wallet-harness](https://github.com/secrypta/wallet-harness) - Corpus of wallet-drain attack vectors as executable Foundry reproductions, for scoring detectors and wallets against labeled cases. MIT.
 * [probix-7702](https://github.com/secrypta/probix-7702) - Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.
+* [realism-gate](https://github.com/KhomDev/realism-gate) - Static check of exploit PoC tests (Foundry, Solana Rust, Anchor TypeScript, Move) for setups that make a passing PoC prove less than it claims (privileged pranks, cheatcode-written storage, assertions that cannot fail, unpinned forks), plus a claim table that binds a report to its PoC. Offline. MIT.
 ### Runtime Monitoring & Scam Detection
 
 These tools complement static analysis by watching contracts post-deployment for honeypots, rug pulls, and adversarial deployer patterns. Most are free to use.
@@ -272,3 +273,6 @@ These tools complement static analysis by watching contracts post-deployment for
 - [token-launch-scan](https://github.com/invisiblemonsters/token-launch-scan) - Multi-chain launch-safety scanner: mint/freeze authority, honeypot behavior, LP lock, holder concentration (EVM + Solana + BSC).
 - [HostDeFi](https://hostdefi.com) - Free token-safety scanner: A+–F grades from on-chain checks (mint/freeze authority, liquidity depth, holder concentration, contract flags) across Solana and 7 EVM chains.
 - [Motech Audit Security Skills](https://github.com/MotechAudit/motech-audit-security-skills) - Open-source agent-readable Solidity security review guidance with reproducible Foundry tests covering reentrancy and access control. Includes vulnerable and mitigated examples. MIT licensed.
+- [priorart](https://github.com/KhomDev/priorart) - Checks an audit or bug-bounty finding against a program's saved prior audits, known issues and scope: has it been found, is it excluded, can it be paid. Quoted evidence with page numbers, no verdict. Offline CLI, MCP server and GitHub Action. MIT.
+- [ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp) - Open-source Solidity & MCP static security gate (SARIF 2.1.0 GitHub Action), live EIP-7702 delegation hijack detector, Solana Token-2022 PermanentDelegate auditor, and DeFi frontend guard.
+- [VibeShield Solana](https://github.com/zColdWater/vibeshield-solana) - Zero-dependency MIT CLI and browser scanner (https://zcoldwater.github.io/vibeshield-solana/) that queries live Solana mainnet RPC to audit SPL Token-2022 extensions (`PermanentDelegate`, `TransferHook`, `TransferFeeConfig`), `BPFLoaderUpgradeab1e` upgrade authority, `actions.json` Blinks CORS, and x402 Solana Pay USDC ATA readiness.
