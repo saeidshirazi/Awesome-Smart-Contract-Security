@@ -145,6 +145,7 @@
 * [drain-scan](https://github.com/secrypta/drain-scan) - Static linter for drain surfaces in smart wallets, ERC-4337 accounts and EIP-7702 delegates; precision-first, public benchmark. MIT.
 * [wallet-harness](https://github.com/secrypta/wallet-harness) - Corpus of wallet-drain attack vectors as executable Foundry reproductions, for scoring detectors and wallets against labeled cases. MIT.
 * [probix-7702](https://github.com/secrypta/probix-7702) - Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.
+* [approval-locker](https://github.com/secrypta/approval-locker) - Foundry test kit that proves which of a wallet's live token approvals are actually drainable by running each against a real drain attempt on a fork; address mode and a GitHub Action. MIT.
 * [realism-gate](https://github.com/KhomDev/realism-gate) - Static check of exploit PoC tests (Foundry, Solana Rust, Anchor TypeScript, Move) for setups that make a passing PoC prove less than it claims (privileged pranks, cheatcode-written storage, assertions that cannot fail, unpinned forks), plus a claim table that binds a report to its PoC. Offline. MIT.
 ### Runtime Monitoring & Scam Detection
 
