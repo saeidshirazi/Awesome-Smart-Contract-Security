@@ -146,6 +146,7 @@
 * [wallet-harness](https://github.com/secrypta/wallet-harness) - Corpus of wallet-drain attack vectors as executable Foundry reproductions, for scoring detectors and wallets against labeled cases. MIT.
 * [probix-7702](https://github.com/secrypta/probix-7702) - Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.
 * [realism-gate](https://github.com/KhomDev/realism-gate) - Static check of exploit PoC tests (Foundry, Solana Rust, Anchor TypeScript, Move) for setups that make a passing PoC prove less than it claims (privileged pranks, cheatcode-written storage, assertions that cannot fail, unpinned forks), plus a claim table that binds a report to its PoC. Offline. MIT.
+* [57blocks Security Plugin](https://github.com/57blocks/security-plugin) - Claude Code plugin (also packaged for Codex and Cursor) that audits Solidity/EVM, Solana, Soroban, Move and TON code: runs Slither and other scanners, re-checks each P0/P1 finding with a second adversarial pass (with Foundry PoCs where possible), and writes P0–P3 reports; benchmarked against Code4rena reports. Apache-2.0.
 ### Runtime Monitoring & Scam Detection
 
 These tools complement static analysis by watching contracts post-deployment for honeypots, rug pulls, and adversarial deployer patterns. Most are free to use.
