@@ -244,6 +244,8 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Smart Contract Security Audit: Intro & Top 5 Best Practices](https://www.getastra.com/blog/security-audit/smart-contract-security/)
 * [Smart Contract Security Verification Standard](https://securing.github.io/SCSVS/)
 * [Security checklists for Ethereum smart contract development](https://arxiv.org/pdf/2008.04761)
+* [Solana pre-launch security checklist](https://orivions.com/blog/solana-pre-launch-security-checklist) - 15 checks before mainnet: upgrade authority multisig, token authorities, verifiable builds, monitoring and incident response.
+* [Anchor security checklist](https://orivions.com/blog/anchor-security-checklist) - 16 checks for common Anchor account-validation mistakes before a Solana audit.
 
 # Bug Bounty & Writeups
 
