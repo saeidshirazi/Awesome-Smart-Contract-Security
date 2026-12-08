@@ -105,6 +105,7 @@
 * [Smart Contract Security 101](https://pro.eattheblocks.com/p/smart-contract-security-101)
 * [Certified Blockchain Security Professional (CBSP)](https://blockchaintrainingalliance.com/products/cbsp)
 * [Learn blockchain security](https://www.infosecinstitute.com/skills/learning-paths/blockchain-security/)
+* [Rugproof: Solana Security Course](https://github.com/KhomDev/rugproof)
 
 # Tools
 ### Visualization
