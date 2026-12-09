@@ -264,6 +264,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Parity Bug Bounty Program](https://www.parity.io/bug-bounty/)
 * [Gitcoint project](https://gitcoin.co/explorer?network=mainnet&idx_status=open&applicants=ALL&order_by=-web3_created)
 * [Code Arena Bugbounty project](https://code4rena.com/)
+* [Audit contest platforms compared: Cantina, Immunefi, Sherlock](https://defi-due-diligence.com/blog/audit-contest-platforms/)
 * [Smartlink Dapps](https://www.smartlink.so/bug-bounty/)
 * [Bug Rap](https://bugrap.io/)
 * [Bug Bounty Programs 2026](https://hackenproof.com/programs?page=4)
