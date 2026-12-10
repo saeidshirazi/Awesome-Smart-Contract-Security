@@ -183,6 +183,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Solidity Bytes32 Converter Online ](https://neptunemutual.com/web3-tools/string-to-bytes32-converter/) - Convert Solidity bytes32 to utf8 string or integers and vice versa.
 * [Online Solidity ABI Encoder](https://neptunemutual.com/web3-tools/solidity-abi-encoder-online/) - Online Solidity ABI Encoder to encode smart contract arguments, and also perform read and write operations on the blockchain.
 * [Ethereum Unit Converter](https://neptunemutual.com/web3-tools/ethereum-unit-converter/) - Online tool to convert the different ethereum denominations (wei, gwei, ether).
+* [Buidl Now](https://buidlnow.com/) - Browser-based Ethereum utilities: transaction decoder, ABI encoder/decoder, revert reason decoder, signature verifier, EIP-712 hasher and CREATE2 address predictor. Most tools run client-side with no sign-up. [Source](https://github.com/pzzaworks/buidl-now), MIT.
 
 # Labs
 
