@@ -134,6 +134,7 @@
 * [Echidna](https://github.com/trailofbits/echidna) - Fuzzer for Ethereum smart contracts. Uses property testing to generate malicious inputs that break smart contracts.
 * [Manticore](https://github.com/trailofbits/manticore) - Symbolic execution tool for Ethereum smart contracts that includes detectors for common security flaws
 * [Mythril OSS](https://github.com/ConsenSys/mythril/) - Open-source security analysis tool for Ethereum smart contracts built around detector modules
+* [OLEG x402 Security Tools](https://github.com/foredstudio/oleg-x402-tools) - Remote MCP server (`https://x402.fored.id/mcp`) and pay-per-call Base/Polygon USDC (x402 v2.53) verification APIs covering Solidity ERC-4626/proxy checks, DNS/TLS, SSL cert chain inspection, webhook security, and GitHub supply-chain audits.
 * [Securify v2.0](https://github.com/eth-sri/securify2) - Static analysis tool from ChainSecurity
 * [Slither](https://github.com/trailofbits/slither) - Static analysis framework, written in Python, with detectors for many common Solidity issues
 * [OpenClaw Audit](https://github.com/juan23z/openclaw-audit) - Free heuristic static analysis scanner for Solidity with a GitHub Action; 12 detectors, calibrated to 0 findings across the OpenZeppelin library. No API keys, MIT.
