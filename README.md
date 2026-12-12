@@ -176,6 +176,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Ethersplay](https://github.com/trailofbits/ethersplay) - Visual disassembler for EVM bytecode built on Binary Ninja
 * [evmlab](https://github.com/ethereum/evmlab) - Utilities for interacting with the Ethereum virtual machine
 * [IDA-EVM](https://github.com/trailofbits/ida-evm) - IDA plugin to view EVM instructions
+* [laymark](https://github.com/erratumxyz/laymark) - Recovers a contract's storage layout from EVM bytecode: slot, offset, width and kind of each variable, and the functions that read and write it.
 * [Panoramix](https://github.com/palkeo/panoramix) - Ethereum decompiler
 * [pyevmasm](https://github.com/trailofbits/pyevmasm) - EVM assembler and disassembler with a CLI and a Python API
 * [Rattle](https://github.com/trailofbits/rattle) - EVM binary static analysis framework. Produces SSA representations of EVM code.
