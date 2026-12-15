@@ -59,6 +59,7 @@
 * [Vertcoin (VTC) was successfully 51% attacked](https://medium.com/coinmonks/vertcoin-vtc-is-currently-being-51-attacked-53ab633c08a4)
 * [Smart contract security audit: tips & tricks](https://www.cossacklabs.com/blog/smart-contract-security-audit-tips-tricks/)
 * [How to check an audit matches deployed bytecode](https://defi-due-diligence.com/blog/how-to-check-an-audit-matches-deployed-bytecode/)
+* [Polymarket disputes moved to UMA's managed oracle: monitors that read only the original OOv2 missed 91.5% of dispute events in the past year](https://libertatem.pro/research/polymarket-disputes-moved-oracles/)
 
 
 # Papers
