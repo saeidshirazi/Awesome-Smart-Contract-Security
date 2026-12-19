@@ -160,6 +160,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Honeypot.is](https://honeypot.is/) - Quick honeypot test for ERC-20 tokens by simulating buy/sell.
 * [RektRadar](https://rektradar.io/) - Real-time Ethereum scam detector with mempool monitoring, deployer graph analysis, and factory pattern detection. Catches rug pulls mid-broadcast and flags honeypots before liquidity is added.
 * [TokenSniffer](https://tokensniffer.com/) - Automated scam detection, auditing, and metrics for ERC-20 tokens.
+* [Lanova AlphaPulse](https://lanovacrypto.com/check/) - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts.
 * [Sharpe Rug Check](https://www.sharpe.ai/rug-check) - Token risk scanner for EVM and Solana assets, covering liquidity, holder, ownership, authority, and honeypot signals
 * [Quantum Audit](https://quantumaudit.app/token/) - Public dashboard of dated token security records for new and established tokens on Ethereum, BNB Chain, Base, Arbitrum, Polygon and Solana: mint, freeze and owner powers, taxes, liquidity lock or burn and holder concentration, combined into a deterministic 0–100 risk score with every factor shown.
 * [ContractScan](https://github.com/dutchaiagency/contractscan-api) - Free client-side smart contract security scanner. Detects proxies, honeypots, rug pulls, and 11 vulnerability patterns across 6 EVM chains. Works in browser, no signup needed.
