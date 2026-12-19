@@ -58,6 +58,7 @@
 * [Use our suite of Ethereum security tools](https://blog.trailofbits.com/2018/03/23/use-our-suite-of-ethereum-security-tools/)
 * [Vertcoin (VTC) was successfully 51% attacked](https://medium.com/coinmonks/vertcoin-vtc-is-currently-being-51-attacked-53ab633c08a4)
 * [Smart contract security audit: tips & tricks](https://www.cossacklabs.com/blog/smart-contract-security-audit-tips-tricks/)
+* [How to check an audit matches deployed bytecode](https://defi-due-diligence.com/blog/how-to-check-an-audit-matches-deployed-bytecode/)
 
 
 # Papers
@@ -145,7 +146,11 @@
 * [drain-scan](https://github.com/secrypta/drain-scan) - Static linter for drain surfaces in smart wallets, ERC-4337 accounts and EIP-7702 delegates; precision-first, public benchmark. MIT.
 * [wallet-harness](https://github.com/secrypta/wallet-harness) - Corpus of wallet-drain attack vectors as executable Foundry reproductions, for scoring detectors and wallets against labeled cases. MIT.
 * [probix-7702](https://github.com/secrypta/probix-7702) - Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.
+* [approval-locker](https://github.com/secrypta/approval-locker) - Foundry test kit that proves which of a wallet's live token approvals are actually drainable by running each against a real drain attempt on a fork; address mode and a GitHub Action. MIT.
 * [realism-gate](https://github.com/KhomDev/realism-gate) - Static check of exploit PoC tests (Foundry, Solana Rust, Anchor TypeScript, Move) for setups that make a passing PoC prove less than it claims (privileged pranks, cheatcode-written storage, assertions that cannot fail, unpinned forks), plus a claim table that binds a report to its PoC. Offline. MIT.
+* [solidity-pre-check](https://github.com/WestLabsAI/solidity-pre-check) - Single-file Solidity pre-check: compiles with solc-js and flags known patterns in the AST (reentrancy before state write, tx.origin auth, unprotected setters, unchecked call/send, delegatecall, selfdestruct, block.timestamp, floating pragma), follows inheritance within the file, plus a pre-deploy checklist. Not an audit. MIT.
+* [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) - Claude Code plugin (also packaged for Codex and Cursor) that audits Solidity/EVM, Solana, Soroban, Move and TON code: runs Slither and other scanners, re-checks each P0/P1 finding with a second adversarial pass (with Foundry PoCs where possible), and writes P0–P3 reports; benchmarked against Code4rena reports. Apache-2.0.
+* [contract-preflight](https://github.com/Agony13/contract-preflight) - Zero-dependency Node.js CLI and GitHub Action for ~100ms static security preflight across Solidity, Solana (Anchor), and Soroban (Rust) smart contracts (14 recurring rules, JSON/Markdown PR tables, CI fail gates). Offline. MIT.
 ### Runtime Monitoring & Scam Detection
 
 These tools complement static analysis by watching contracts post-deployment for honeypots, rug pulls, and adversarial deployer patterns. Most are free to use.
@@ -165,7 +170,8 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Solidity MEV Bot Scam Detector](https://github.com/mevdao-org/solidity-mev-bot-scam-detector) - Pattern scanner for the fake "MEV bot" Remix contracts pushed in YouTube tutorials: flags decoy mempool functions (parseMempool, callMempool), hidden recipient addresses rebuilt from hex slices, and full-balance transfers inside start() or withdrawal(). MIT.
 * [ownerwatch](https://github.com/imal1ice/ownerwatch) - Open-source admin-surface monitor for EVM contracts: tracks owners, proxy admins, Safe signers and threshold, timelock delays and EIP-2535 diamond facets, and alerts the moment any of them change. Runs as a CLI, a GitHub Action or an MCP server; also drafts and verifies ERC-8241 control disclosures.
 * [Solana Rent & Rug Shield](https://rentandrugshield.com) - Pre-buy 10-layer Solana SPL and Token-2022 token risk scanner and inner-CPI transaction drain simulator: checks mint and freeze authorities, transfer fees, permanent delegates, transfer hooks, LP lock/burn status, and holder concentration, plus read-only wallet rent exposure. Free web UI without signup, with an open-source [MCP server](https://github.com/sonnyman2014/solana-rent-rug-shield-mcp) and x402 API.
-* [Project-2505](https://project-2505.com) - Free, read-only token and wallet checker for Ethereum, Base, BNB Chain, Arbitrum and Polygon: rates each token Alive, Risky, Dying or Dead from exchange listings, market data, liquidity, contract security and exploit history. No wallet connection needed.
+* [evm-token-check](https://github.com/solwhalelabs/evm-token-check) - Read-only Python command-line tool that lists factual fields for an EVM token or contract from JSON-RPC reads: bytecode size, ERC-20 fields, owner, EIP-1967 proxy slots, mint, pause and blacklist selectors found in bytecode, and a sample of Transfer logs. It gives no rating or verdict. Standard library only, MIT licensed.
+* [Project-2505](https://project-2505.com) - Read-only token and wallet checker for Ethereum, Base, BNB Chain, Arbitrum and Polygon: rates each token Alive, Risky or Dead from exchange listings, market data, supply, liquidity and contract security. The free checks need no wallet connection.
 ### Reverse Engineering
 
 * [abi-decompiler](https://github.com/beched/abi-decompiler) - EVM reverse engineering helper utility
@@ -173,6 +179,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Ethersplay](https://github.com/trailofbits/ethersplay) - Visual disassembler for EVM bytecode built on Binary Ninja
 * [evmlab](https://github.com/ethereum/evmlab) - Utilities for interacting with the Ethereum virtual machine
 * [IDA-EVM](https://github.com/trailofbits/ida-evm) - IDA plugin to view EVM instructions
+* [laymark](https://github.com/erratumxyz/laymark) - Recovers a contract's storage layout from EVM bytecode: slot, offset, width and kind of each variable, and the functions that read and write it.
 * [Panoramix](https://github.com/palkeo/panoramix) - Ethereum decompiler
 * [pyevmasm](https://github.com/trailofbits/pyevmasm) - EVM assembler and disassembler with a CLI and a Python API
 * [Rattle](https://github.com/trailofbits/rattle) - EVM binary static analysis framework. Produces SSA representations of EVM code.
@@ -241,6 +248,8 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Smart Contract Security Audit: Intro & Top 5 Best Practices](https://www.getastra.com/blog/security-audit/smart-contract-security/)
 * [Smart Contract Security Verification Standard](https://securing.github.io/SCSVS/)
 * [Security checklists for Ethereum smart contract development](https://arxiv.org/pdf/2008.04761)
+* [Solana pre-launch security checklist](https://orivions.com/blog/solana-pre-launch-security-checklist) - 15 checks before mainnet: upgrade authority multisig, token authorities, verifiable builds, monitoring and incident response.
+* [Anchor security checklist](https://orivions.com/blog/anchor-security-checklist) - 16 checks for common Anchor account-validation mistakes before a Solana audit.
 
 # Bug Bounty & Writeups
 
@@ -261,6 +270,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [Parity Bug Bounty Program](https://www.parity.io/bug-bounty/)
 * [Gitcoint project](https://gitcoin.co/explorer?network=mainnet&idx_status=open&applicants=ALL&order_by=-web3_created)
 * [Code Arena Bugbounty project](https://code4rena.com/)
+* [Audit contest platforms compared: Cantina, Immunefi, Sherlock](https://defi-due-diligence.com/blog/audit-contest-platforms/)
 * [Smartlink Dapps](https://www.smartlink.so/bug-bounty/)
 * [Bug Rap](https://bugrap.io/)
 * [Bug Bounty Programs 2026](https://hackenproof.com/programs?page=4)
@@ -275,6 +285,6 @@ These tools complement static analysis by watching contracts post-deployment for
 - [token-launch-scan](https://github.com/invisiblemonsters/token-launch-scan) - Multi-chain launch-safety scanner: mint/freeze authority, honeypot behavior, LP lock, holder concentration (EVM + Solana + BSC).
 - [HostDeFi](https://hostdefi.com) - Free token-safety scanner: A+–F grades from on-chain checks (mint/freeze authority, liquidity depth, holder concentration, contract flags) across Solana and 7 EVM chains.
 - [Motech Audit Security Skills](https://github.com/MotechAudit/motech-audit-security-skills) - Open-source agent-readable Solidity security review guidance with reproducible Foundry tests covering reentrancy and access control. Includes vulnerable and mitigated examples. MIT licensed.
-- [priorart](https://github.com/KhomDev/priorart) - Checks an audit or bug-bounty finding against a program's saved prior audits, known issues and scope: has it been found, is it excluded, can it be paid. Quoted evidence with page numbers, no verdict. Offline CLI, MCP server and GitHub Action. MIT.
+- [priorart](https://github.com/KhomDev/priorart) - Checks an audit or bug-bounty finding against a program's saved prior audits, known issues and scope: has it been found, is it excluded, can it be paid. Quoted evidence with page numbers, no verdict. CLI, MCP server and GitHub Action. Search and the MCP server read saved files only; priorart fetch is the one CLI command that uses the network. MIT.
 - [ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp) - Open-source Solidity & MCP static security gate (SARIF 2.1.0 GitHub Action), live EIP-7702 delegation hijack detector, Solana Token-2022 PermanentDelegate auditor, and DeFi frontend guard.
 - [VibeShield Solana](https://github.com/zColdWater/vibeshield-solana) - Zero-dependency MIT CLI and browser scanner (https://zcoldwater.github.io/vibeshield-solana/) that queries live Solana mainnet RPC to audit SPL Token-2022 extensions (`PermanentDelegate`, `TransferHook`, `TransferFeeConfig`), `BPFLoaderUpgradeab1e` upgrade authority, `actions.json` Blinks CORS, and x402 Solana Pay USDC ATA readiness.
