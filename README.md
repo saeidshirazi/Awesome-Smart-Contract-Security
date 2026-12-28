@@ -176,6 +176,7 @@ These tools complement static analysis by watching contracts post-deployment for
 * [abi-decompiler](https://github.com/beched/abi-decompiler) - EVM reverse engineering helper utility
 * [ethereum-dasm](https://github.com/tintinweb/ethereum-dasm) - EVM disassembler with static and dynamic analysis abilities, including function signature lookup
 * [Ethersplay](https://github.com/trailofbits/ethersplay) - Visual disassembler for EVM bytecode built on Binary Ninja
+* [EVM Decompiler](https://evmdecompiler.buonalabs.com) - Web decompiler for EVM bytecode with proxy following, storage layout with live values and risk signals. Free to use without an account; not open source.
 * [evmlab](https://github.com/ethereum/evmlab) - Utilities for interacting with the Ethereum virtual machine
 * [IDA-EVM](https://github.com/trailofbits/ida-evm) - IDA plugin to view EVM instructions
 * [laymark](https://github.com/erratumxyz/laymark) - Recovers a contract's storage layout from EVM bytecode: slot, offset, width and kind of each variable, and the functions that read and write it.
