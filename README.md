@@ -151,6 +151,7 @@
 * [solidity-pre-check](https://github.com/WestLabsAI/solidity-pre-check) - Single-file Solidity pre-check: compiles with solc-js and flags known patterns in the AST (reentrancy before state write, tx.origin auth, unprotected setters, unchecked call/send, delegatecall, selfdestruct, block.timestamp, floating pragma), follows inheritance within the file, plus a pre-deploy checklist. Not an audit. MIT.
 * [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) - Claude Code plugin (also packaged for Codex and Cursor) that audits Solidity/EVM, Solana, Soroban, Move and TON code: runs Slither and other scanners, re-checks each P0/P1 finding with a second adversarial pass (with Foundry PoCs where possible), and writes P0–P3 reports; benchmarked against Code4rena reports. Apache-2.0.
 * [contract-preflight](https://github.com/Agony13/contract-preflight) - Zero-dependency Node.js CLI and GitHub Action for ~100ms static security preflight across Solidity, Solana (Anchor), and Soroban (Rust) smart contracts (14 recurring rules, JSON/Markdown PR tables, CI fail gates). Offline. MIT.
+* [SolGuard-SARIF](https://github.com/AnityaLab/solguard-sarif) - Zero-dependency SARIF 2.1.0 static security scanner for Anchor/Token-2022 programs and offline AI-agent SPL/USDC transaction policy firewall, with baseline CI gates and GitHub Action. Apache-2.0.
 ### Runtime Monitoring & Scam Detection
 
 These tools complement static analysis by watching contracts post-deployment for honeypots, rug pulls, and adversarial deployer patterns. Most are free to use.
